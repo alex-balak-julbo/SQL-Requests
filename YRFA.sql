@@ -44,18 +44,3 @@ and sv.BPRPAY_0 between %5% and %6%
 and sv.BPCGRU_0 between %7% and %8%
 and it.X6RFA_0 between %9% and %10%
 and sv.YNATURE_0 between %11% and %12%
-
-
-SINVOICE
-SINVOICEV
-SINVOICED
-BPCUSTOMER
-ITMSALES
-ATABDIV
-DIV1
-DIV2
-DIV3
-ATEXTRA
-TEX1
-TEX2
-TEX3
